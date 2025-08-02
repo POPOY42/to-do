@@ -1,0 +1,135 @@
+body{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: rgb(236, 236, 236);
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    min-height: 100vh;         
+    margin: 0;
+}
+.formContainer {
+    background-color: white;
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.createAccountContainer h2{
+    text-align: center;
+}
+
+.inputs {
+    width: 90%;
+    height: 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.createAccountForm label {
+    display: block;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 500;
+    color: rgb(52, 52, 52);
+    font-size: 14px;
+}
+.create {
+    display: block;
+    text-decoration: none;
+    background-color: rgb(56, 56, 206);
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    color: white;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.continueWithGoogle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: white;
+    border: 1px solid #ccc;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    color: #444;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease;
+}
+
+.continueWithGoogle img {
+    width: 18px;
+    height: 18px;
+}
+
+.continueWithGoogle:hover {
+    background-color: #f5f5f5;
+}
+
+.loginText{
+    text-align: center;
+}
+.loginText a{
+    text-decoration: none;
+}
+.passwordError{
+    font-size: 12px;
+    margin: 2px 0 10px 5px;
+    color: red;
+}
+#emailError{
+    font-size: 12px;
+    margin: 2px 0 10px 5px;
+    color: red;
+}
+
+@media screen and (max-width: 480px) {
+    .formContainer {
+        max-width: 320px;
+        padding: 15px;
+    }
+
+    .inputs {
+        font-size: 13px;
+        height: 35px;
+        padding: 8px;
+    }
+
+    .labels {
+        font-size: 13px;
+    }
+
+    .create, .loginNow {
+        font-size: 13px;
+        width: 99%;
+    }
+
+    .continueWithGoogle {
+        font-size: 13px;
+        padding: 8px;
+        gap: 8px;
+    }
+
+    h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+}

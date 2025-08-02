@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dash.css">
+</head>
+
+
+<body>
+    <div class="container">
+        <aside>
+            <h2 class="to-do-list">To Do List</h2>
+            <div class="main-menu">
+                <p class="MAIN MENU">MAIN MENU</p>
+                <div class="navsContainer">
+                    <div class="navs">
+                        <img src="../dashboards/pics/todo.jpg" alt="logo" width="20px">
+                        <a href="#TODO">To-do</a>
+                    </div>
+
+                    <div class="navs">
+                        <img src="../dashboards/pics/finish-logo.png" alt="logo" width="20px">
+                        <a href="#finish">Finished Tasks</a>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main>
+            <div class="helloName">
+                <h1 class="dash-h1">Welcome, <span id="welcomeName"></span></h1>
+                <p>What do you do to plan today?</p>
+            </div>
+            
+            <div id="TODO">
+                <h3>Today Task</h3>
+                <div class="taskInputContainer">
+                    <div class="inpot">
+                        <input type="text" name="taskInput" id="taskInput">
+                        <button id="addTaskButton">Add Task</button>
+                    </div>
+                    <ul class="taskContainer" id="taskContainer">
+                        <!--Here are the tasks-->
+                    </ul>
+                </div>
+            </div>
+
+            <div id="finish">
+                <h3 class="finishedd">finished tasks</h3>
+            </div>
+        </main>
+        
+    </div>
+    <script src="dashboard.js "></script>
+</body>
+</html>
